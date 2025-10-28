@@ -9,6 +9,9 @@ import Xicon from "./assets/Xicon.png";
 function App() {
   const [showoption, setShowoption] = useState(false);
   const [showoptiontwo, setshowoptiontwo] = useState(false);
+  const [showoptionthree, setshowoptionthreeo] = useState(false);
+  const [showoptionfour, setshowoptionfour] = useState(false);
+  const [showoptionfive, setshowoptionfive] = useState(false);
   return (
     <div className="mx-[60px] text-white  mt-[32px] ">
       <div className="main-gradient"></div>
@@ -55,9 +58,32 @@ function App() {
               </div>
               <div className="w-full ">
                 <p className="text-sm"> Chain </p>
-                <div className="flex  items-center  justify-between h-12 bg-[#1B1C1D] mt-1  py-[12px] px-[16px] rounded-2xl w-full">
+                <div className="flex relative items-center  justify-between h-12 bg-[#1B1C1D] mt-1  py-[12px] px-[16px] rounded-2xl w-full">
+                    <div
+                  onClick={() => setshowoptionfive(!showoptionfive)}
+                  className="flex cursor-pointer  items-center  justify-between h-12 bg-[#1B1C1D] mt-1  py-[12px] px-[16px] rounded-2xl w-full"
+                >
                   <p className="text-base font-bold  ">SOL </p>
-                  <IoIosArrowDown />
+                  {showoptionfive ? <IoIosArrowUp /> : <IoIosArrowDown />}
+                </div>
+
+                   <div>
+                  {showoptionfive && (
+                    <div className="bg-[#121315] p-6 flex flex-col gap-3 mt-1 left-0 top-[50px] rounded-2xl border absolute w-full  border-[#EAEAFF29]/16  z-20">
+                      <p className="font-medium text-base cursor-pointer  text-[#FFFFFFB8]/72   ">
+                       Bitcoin
+                      </p>
+                      <div className="flex items-center  justify-between ">
+                        Etherium{" "}
+                        <TiTick className="bg-[#00bbff] h-[17px] w-[17px]  text-black rounded-full " />
+                      </div>
+                      <p className="font-medium text-base cursor-pointer  text-[#FFFFFFB8]/72   ">
+                        SUI
+                      </p>
+                     
+                    </div>
+                  )}
+                </div>
                 </div>
               </div>
             </div>
@@ -65,9 +91,31 @@ function App() {
             <div className="flex gap-4 mt-4  ">
               <div className="w-full ">
                 <p className="text-sm"> Currency </p>
-                <div className="flex items-center  justify-between h-12 bg-[#1B1C1D] mt-1  py-[12px] px-[16px] rounded-2xl w-full">
+                <div className="flex items-center relative justify-between h-12 bg-[#1B1C1D] mt-1  py-[12px] px-[16px] rounded-2xl w-full">
+                   <div
+                  onClick={() => setshowoptionfour(!showoptionfour)}
+                  className="flex cursor-pointer  items-center  justify-between h-12 bg-[#1B1C1D] mt-1  py-[12px] px-[16px] rounded-2xl w-full"
+                >
                   <p className="text-base font-bold  ">SOL </p>
-                  <IoIosArrowDown />
+                  {showoptionfour ? <IoIosArrowUp /> : <IoIosArrowDown />}
+                </div>
+                    <div>
+                  {showoptionfour && (
+                    <div className="bg-[#121315] p-6 flex flex-col gap-3 mt-1 left-0 top-[50px] rounded-2xl border absolute w-full  border-[#EAEAFF29]/16  z-20">
+                      <p className="font-medium text-base cursor-pointer  text-[#FFFFFFB8]/72   ">
+                       Bitcoin
+                      </p>
+                      <div className="flex items-center  justify-between ">
+                        Etherium{" "}
+                        <TiTick className="bg-[#00bbff] h-[17px] w-[17px]  text-black rounded-full " />
+                      </div>
+                      <p className="font-medium text-base cursor-pointer  text-[#FFFFFFB8]/72   ">
+                        SUI
+                      </p>
+                     
+                    </div>
+                  )}
+                </div>
                 </div>
               </div>
               <div className="w-full ">
@@ -75,7 +123,7 @@ function App() {
                 <p className="h-12 bg-[#1B1C1D] mt-1  py-[12px] px-[16px] text-base font-bold rounded-2xl w-full ">
                   TKN
                 </p>
-                <span className="font-normal mt-1 text-[10px] text-[#FFFFFF99]/60 ">
+                <span className="font-normal mt-1 text-[10px] text-[#FFFFFF99]/60  whitespace-nowrap ">
                   Soft cap auto-sets to 70%:{" "}
                   <span className="text-white font-medium  ">700 SOL</span>
                 </span>
@@ -94,13 +142,41 @@ function App() {
             <div className="flex gap-4 mt-4 ">
               <div className="w-full">
                 <p className="text-sm"> Category </p>
-                <div className="flex  items-center  justify-between h-12 bg-[#1B1C1D] mt-1  py-[12px] px-[16px] rounded-2xl w-full">
+                <div className="flex  items-center relative  justify-between h-12 bg-[#1B1C1D] mt-1  py-[12px] px-[16px] rounded-2xl w-full">
+                   <div
+                  onClick={() => setshowoptionthreeo(!showoptionthree)}
+                  className="flex cursor-pointer  items-center  justify-between h-12 bg-[#1B1C1D] mt-1  py-[12px] px-[16px] rounded-2xl w-full"
+                >
                   <p className="text-base font-bold  ">Crypto </p>
-                  <IoIosArrowDown />
+                  {showoptionthree ? <IoIosArrowUp /> : <IoIosArrowDown />}
+                </div>
+                  {/* <IoIosArrowDown /> */}
+                   <div>
+                  {showoptionthree && (
+                    <div className="bg-[#121315] p-6 top-[50px] left-0  flex flex-col gap-3 mt-1 rounded-2xl border absolute w-full  border-[#EAEAFF29]/16  z-20">
+                      <p className="font-medium text-base cursor-pointer  text-[#FFFFFFB8]/72   ">
+                        3 hours
+                      </p>
+                      <div className="flex items-center  justify-between ">
+                        Launch Now{" "}
+                        <TiTick className="bg-[#00bbff] h-[17px] w-[17px]  text-black rounded-full " />
+                      </div>
+                      <p className="font-medium text-base cursor-pointer  text-[#FFFFFFB8]/72   ">
+                        6 hours
+                      </p>
+                      <p className="font-medium text-base cursor-pointer  text-[#FFFFFFB8]/72   ">
+                        12 hours
+                      </p>
+                      <p className="font-medium text-base cursor-pointer  text-[#FFFFFFB8]/72   ">
+                        24 hours
+                      </p>
+                    </div>
+                  )}
+                </div>
                 </div>
               </div>
               <div className="w-full">
-                <p className="text-sm">SOL price (USD) for estimates </p>
+                <p className="text-sm">SOL price (USD)  </p>
                 <p className="h-12 bg-[#1B1C1D] mt-1  py-[12px] px-[16px] text-base font-bold rounded-2xl w-full ">
                   150
                 </p>
@@ -226,7 +302,7 @@ function App() {
                       className="h-[17px] w-[17px] rounded-full text-black hover:cursor-help  "
                       style={{ fill: "#FFFFFF99" }}
                     />
-                    <div className="absolute invisible hover-text group-hover:visible bg-gray-900 text-white text-xs rounded p-2  left-4 -top-16   z-50">
+                    <div className="absolute invisible hover-text1 group-hover:visible bg-gray-900 text-white text-xs rounded p-2  left-4 -top-16   z-50">
                       Engaging image for your project. Shown at the bottom;
                       editable later. Choose banner or video (one). Recommended
                       1200×400.
@@ -247,7 +323,7 @@ function App() {
                       className="h-[17px] w-[17px] rounded-full text-black hover:cursor-help  "
                       style={{ fill: "#FFFFFF99" }}
                     />
-                    <div className="absolute invisible hover-text group-hover:visible bg-gray-900 text-white text-xs rounded p-2  left-4 -top-16   z-50">
+                    <div className="absolute invisible hover-text group-hover:visible bg-gray-900 text-white text-xs rounded p-2  -top-16   z-50">
                       Engaging image for your project. Shown at the bottom;
                       editable later. Choose banner or video (one). Recommended
                       1200×400.
@@ -390,11 +466,11 @@ function App() {
         >
           <section className="creator-summary-div    ">
             <div className="flex items-center justify-between ">
-              <p className="text-base text-[#FFFFFF99]/60 font-normal ">
+              <p className="text-base text-[#FFFFFF99]/60 font-normal  pr-5 ">
                 Design-only preview. The creating wallet will be the payout and
                 authority in contracts. No wallet inputs here.{" "}
               </p>
-              <div>
+              <div className="flex items-center">
                 <button className=" w-[120px] h-[44px] rounded-2xl text-black font-bold bg-white  text-sm  ">
                   Export JSON
                 </button>

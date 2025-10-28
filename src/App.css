@@ -188,10 +188,26 @@ body {
   z-index: 1;
 }
 
+.hover-text1 {
+  width: 172px;
+  padding: 16px;
+  border: 6px solid #eaeaff29;
+  background: #121315;
+  border-radius: 32px;
+  left: 16px;
+}
 .hover-text {
   width: 172px;
   padding: 16px;
   border: 6px solid #eaeaff29;
   background: #121315;
   border-radius: 32px;
+  left: 16px;
+}
+@media screen and (max-width: 1300px) {
+  .hover-text{
+      left: auto ;
+    right: 20px !important;
+
+  }
 }
